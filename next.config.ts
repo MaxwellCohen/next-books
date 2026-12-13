@@ -1,11 +1,6 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
-  cacheComponents: false,
-  experimental: {
-    inlineCss: false,
-    useOffline: false,
-  },
   images: {
     // Workers resize through the IMAGES binding in wrangler.jsonc.
     // Vercel and Netlify use the built-in optimizer.
@@ -17,9 +12,6 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  partialPrefetching: false,
-  reactCompiler: false,
-  typedRoutes: true,
 };
 
 export default nextConfig;
